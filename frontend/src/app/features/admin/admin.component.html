@@ -1,0 +1,51 @@
+<header class="top">
+  <div>
+    <p class="eyebrow">Panel administrador</p>
+    <p class="user">{{ auth.username() }}</p>
+  </div>
+  <div class="actions">
+    <button type="button" class="ghost" (click)="load()" [disabled]="loading">Actualizar</button>
+    <button type="button" class="ghost" (click)="logout()">Cerrar sesión</button>
+  </div>
+</header>
+
+<main class="layout">
+  @if (loading && !data) {
+    <p>Cargando resultados…</p>
+  }
+
+  @if (errorMessage) {
+    <div class="alert">{{ errorMessage }}</div>
+  }
+
+  @if (data) {
+    <section class="grid">
+      <article class="card highlight">
+        <p class="label">NPS</p>
+        <p class="value">{{ data.nps }}</p>
+      </article>
+      <article class="card">
+        <p class="label">Encuestados</p>
+        <p class="value">{{ data.totalEncuestados }}</p>
+      </article>
+      <article class="card">
+        <p class="label">Promotores (9-10)</p>
+        <p class="value">{{ data.promotores }}</p>
+      </article>
+      <article class="card">
+        <p class="label">Neutros (7-8)</p>
+        <p class="value">{{ data.neutros }}</p>
+      </article>
+      <article class="card">
+        <p class="label">Detractores (0-6)</p>
+        <p class="value">{{ data.detractores }}</p>
+      </article>
+    </section>
+
+    <section class="formula">
+      <p>
+        NPS = (Promotores − Detractores) ÷ Total encuestados × 100
+      </p>
+    </section>
+  }
+</main>

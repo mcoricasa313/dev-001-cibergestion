@@ -1,0 +1,99 @@
+:host {
+  display: block;
+  color: #0f172a;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 6vw;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.user {
+  margin: 0.15rem 0 0;
+  font-weight: 600;
+}
+
+.layout {
+  padding: 2rem 6vw 3rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  padding: 1.25rem;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  box-shadow: 0 14px 35px rgba(15, 23, 42, 0.06);
+}
+
+.card.highlight {
+  background: linear-gradient(145deg, #1d4ed8, #22d3ee);
+  color: #f8fafc;
+  border: none;
+}
+
+.label {
+  margin: 0;
+  font-size: 0.85rem;
+  color: inherit;
+  opacity: 0.85;
+}
+
+.value {
+  margin: 0.35rem 0 0;
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.formula {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border-radius: 12px;
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  color: #475569;
+}
+
+.alert {
+  margin-bottom: 1rem;
+  padding: 0.85rem;
+  border-radius: 10px;
+  background: rgba(239, 68, 68, 0.12);
+  color: #991b1b;
+  border: 1px solid rgba(239, 68, 68, 0.35);
+}
+
+button.ghost {
+  border: 1px solid #cbd5e1;
+  background: transparent;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+button.ghost:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}

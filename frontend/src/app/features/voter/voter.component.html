@@ -1,0 +1,43 @@
+<header class="top">
+  <div>
+    <p class="eyebrow">Encuesta NPS</p>
+    <p class="user">Hola, {{ auth.username() }}</p>
+  </div>
+  <button type="button" class="ghost" (click)="logout()">Cerrar sesión</button>
+</header>
+
+@if (!completed) {
+  <main class="layout">
+    <article class="question-card">
+      <p class="question-label">Pregunta principal</p>
+      <h1 class="question-text">
+        ¿Cuán probable es que recomiende el producto o servicio a un familiar o amigo?
+      </h1>
+      <p class="question-scale">Seleccione una puntuación del 0 al 10.</p>
+
+      @if (errorMessage) {
+        <div class="alert">{{ errorMessage }}</div>
+      }
+
+      <div class="scale">
+        @for (s of scores; track s) {
+          <button type="button" class="score-btn" [disabled]="loading" (click)="select(s)">
+            {{ s }}
+          </button>
+        }
+      </div>
+
+      @if (loading) {
+        <p class="status">Guardando…</p>
+      }
+    </article>
+  </main>
+} @else {
+  <main class="layout">
+    <article class="thankyou">
+      <h2>¡Gracias!</h2>
+      <p>Su calificación fue registrada correctamente.</p>
+      <button type="button" class="ghost" (click)="logout()">Salir</button>
+    </article>
+  </main>
+}

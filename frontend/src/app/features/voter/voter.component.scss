@@ -1,0 +1,122 @@
+:host {
+  display: block;
+  color: #0f172a;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 6vw;
+  border-bottom: 1px solid #e2e8f0;
+  background: #ffffffcc;
+  backdrop-filter: blur(8px);
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.user {
+  margin: 0.15rem 0 0;
+  font-weight: 600;
+}
+
+.layout {
+  display: flex;
+  justify-content: center;
+  padding: 3rem 1rem 4rem;
+}
+
+.question-card {
+  width: min(960px, 100%);
+  padding: 2.5rem;
+  border-radius: 18px;
+  background: radial-gradient(circle at top, #dbeafe, #eff6ff 55%, #ffffff);
+  border: 1px solid #bfdbfe;
+  box-shadow: 0 30px 80px rgba(37, 99, 235, 0.18);
+  text-align: center;
+}
+
+.question-label {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #1d4ed8;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.question-text {
+  margin: 1rem auto 0.75rem;
+  font-size: clamp(1.35rem, 3vw, 2rem);
+  line-height: 1.25;
+  max-width: 42rem;
+}
+
+.question-scale {
+  margin: 0 auto 1.75rem;
+  color: #475569;
+}
+
+.scale {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(52px, 1fr));
+  gap: 0.55rem;
+}
+
+.score-btn {
+  padding: 0.65rem 0;
+  border-radius: 10px;
+  border: 1px solid #cbd5f5;
+  background: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+.score-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(37, 99, 235, 0.25);
+}
+
+.score-btn:disabled {
+  opacity: 0.45;
+  cursor: wait;
+}
+
+.status {
+  margin-top: 1rem;
+  color: #1e293b;
+}
+
+.alert {
+  margin: 0 auto 1rem;
+  max-width: 36rem;
+  padding: 0.85rem;
+  border-radius: 10px;
+  background: rgba(239, 68, 68, 0.12);
+  color: #991b1b;
+  border: 1px solid rgba(239, 68, 68, 0.35);
+}
+
+.thankyou {
+  width: min(560px, 100%);
+  padding: 2rem;
+  border-radius: 16px;
+  background: #ecfdf3;
+  border: 1px solid #bbf7d0;
+  text-align: center;
+}
+
+button.ghost {
+  border: 1px solid #cbd5e1;
+  background: transparent;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  cursor: pointer;
+}

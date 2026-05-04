@@ -1,0 +1,6 @@
+@NPS.Api_HostAddress = http://localhost:5186
+
+GET {{NPS.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

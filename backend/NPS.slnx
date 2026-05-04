@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NPS.Api/NPS.Api.csproj" />
+    <Project Path="src/NPS.Application/NPS.Application.csproj" />
+    <Project Path="src/NPS.Domain/NPS.Domain.csproj" />
+    <Project Path="src/NPS.Infrastructure/NPS.Infrastructure.csproj" />
+  </Folder>
+</Solution>
